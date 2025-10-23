@@ -1,0 +1,37 @@
+.articulo-caja {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.articulo-contenido .titulo-articulo {
+    font-size: 2.5em;
+    color: #003366;
+}
+
+.imagen-principal {
+    width: 1250px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.imagenarticulo{
+    width: 600px;
+    border-radius: 2px;
+    margin-bottom: 7px;
+    padding-bottom: 3px;
+    
+}
+
+.cuerpo-articulo {
+    font-size: 1.1em;
+    line-height: 1.7;
+    text-align: justify; /* Texto justificado */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+p {
+    margin-bottom: 20px;
+}
+

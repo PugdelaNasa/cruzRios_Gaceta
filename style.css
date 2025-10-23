@@ -1,0 +1,151 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding-bottom: 4em;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.menu{
+    background-color: #003366; 
+    padding: 10px 0;
+    border-bottom: 3px solid #FFCC00; 
+}
+
+.letraMenu{
+    color: #FFFFFF;
+    font-size: 1.1em;
+    font-weight: bold;
+
+}
+
+.menu_inline{
+    display: inline; 
+    padding-left: 450px;
+    padding-top: 1.5em;
+
+}
+
+.menu_inline2{
+    display: inline; 
+    padding-left: 50px;
+    padding-top: 1.5em;
+}
+
+.comunidad {
+  width: 150px;
+  padding-bottom: 1em;
+  
+  
+}
+
+.imgGaceta{
+    width: 180px;
+    padding-bottom: 1em;
+    padding-left: 1em;
+    padding-top: 0.5em;
+}
+
+.container {
+    margin-left: 80px; 
+    margin-right: 80px; 
+    margin-top: 40px; 
+
+}
+
+h1, h2 {
+    color: #003366; /* Azul UNAM */
+}
+
+a {
+    text-decoration: none;
+    color: #005A9C; /* Azul más claro */
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- (Req 1) Barra de Navegación --- */
+
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+
+
+.seccion-card {
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden; /* Para que la imagen respete los bordes */
+    transition: transform 0.3s ease;
+}
+
+.seccion-img{
+    width: 500px;
+    padding-bottom: 1em;
+    align-items: center;
+}
+
+
+
+
+
+.seccion-card-contenido {
+    padding: 20px;
+}
+
+.seccion-card-contenido h2 {
+    margin-top: 0;
+    font-size: 1.6em;
+}
+
+.seccion-card-contenido p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+.seccion-card-contenido a {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* --- Estilos de las Páginas de Sección (comunidad.html, etc.) --- */
+.seccion-articulos {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.encabezadonoticias{
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+/* --- Footer (Opcional pero recomendado) --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 40px;
+}
+
+
